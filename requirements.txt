@@ -1,0 +1,16 @@
+streamlit>=1.35
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+spacy>=3.7
+nltk>=3.8
+sentence-transformers>=2.6
+PyMuPDF>=1.24
+pdfplumber>=0.11
+python-docx>=1.1
+plotly>=5.22
+matplotlib>=3.8
+Faker>=25.0
+joblib>=1.4
+openpyxl>=3.1
+reportlab>=4.2

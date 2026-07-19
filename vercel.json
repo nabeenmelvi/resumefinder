@@ -1,0 +1,12 @@
+{
+  "buildCommand": "pip install -r requirements.txt && python -m spacy download en_core_web_sm",
+  "devCommand": "streamlit run app.py",
+  "outputDirectory": ".streamlit",
+  "framework": "streamlit",
+  "env": {
+    "STREAMLIT_SERVER_HEADLESS": "true",
+    "STREAMLIT_SERVER_PORT": "8501",
+    "STREAMLIT_SERVER_ENABLECORS": "false",
+    "STREAMLIT_SERVER_ENABLEXSRFPROTECTION": "true"
+  }
+}
