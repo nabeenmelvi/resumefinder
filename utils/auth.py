@@ -90,6 +90,6 @@ def is_session_valid(login_time_iso: str) -> bool:
 
 def ensure_default_admin():
     """Creates a default admin/admin123 account on first run, for demo purposes."""
-    existing = db.execute("SELECT user_id FROM users WHERE role = 'admin'", fetch="one")
+    existing = db.execute("SELECT user_id FROM users WHERE username = 'admin'", fetch="one")
     if existing is None:
         create_user("admin", "Admin@123", "admin", full_name="Default Admin")
